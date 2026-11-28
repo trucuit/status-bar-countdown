@@ -1,7 +1,7 @@
 # Install Checklist (macOS)
 
 Updated: 2026-03-01
-App: `/Users/<user>/Public/Projects/StatusBarCountdown/dist/StatusBarCountdown.app`
+App: `dist/StatusBarCountdown.app`
 
 ## 1) Build & Bundle
 
@@ -46,8 +46,8 @@ Current result:
 - [ ] Uninstall/reinstall test
 
 Current result:
-- `/Users/<user>/Public/Projects/StatusBarCountdown/dist/StatusBarCountdown-apple-silicon.zip` created
-- `/Users/<user>/Public/Projects/StatusBarCountdown/dist/StatusBarCountdown-apple-silicon.dmg` created
+- `dist/StatusBarCountdown-apple-silicon.zip` created
+- `dist/StatusBarCountdown-apple-silicon.dmg` created
 
 ## Verdict
 
